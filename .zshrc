@@ -18,6 +18,7 @@ export PATH="$HOME/.config/emacs/bin:$PATH"
 . "$HOME/.cargo/env"
 export PATH=$PATH:$(go env GOPATH)/bin
 export FYNE_THEME=dark
+export _JAVA_AWT_WM_NONREPARENTING=1
 
 # Git branch function
 git_branch() {
