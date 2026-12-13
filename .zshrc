@@ -45,7 +45,10 @@ zsh-defer -c '
   source "${HOME}/.local/share/zsh-history-substring-search/zsh-history-substring-search.zsh"
   bindkey "^[[A" history-substring-search-up
   bindkey "^[[B" history-substring-search-down
+  bindkey "^[OA" history-substring-search-up
+  bindkey "^[OB" history-substring-search-down
 '
+
 zsh-defer -c 'eval "$(direnv hook zsh)" 2>/dev/null'
 zsh-defer -c 'eval "$(zoxide init zsh)" 2>/dev/null'
 
