@@ -17,6 +17,7 @@ export FZF_DEFAULT_OPTS="--color=bg+:#363a4f,bg:#24273a,spinner:#f4dbd6,hl:#ed87
 export PATH="$HOME/.config/emacs/bin:$PATH"
 . "$HOME/.cargo/env"
 export PATH=$PATH:$(go env GOPATH)/bin
+export PATH="$HOME/.local/bin:$PATH"
 export FYNE_THEME=dark
 export _JAVA_AWT_WM_NONREPARENTING=1
 
