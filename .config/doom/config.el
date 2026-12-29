@@ -85,3 +85,8 @@
 
 (use-package! fasm-mode
   :mode ("\\.fasm\\'" "\\.asm\\'"))
+
+(after! eglot
+  (add-to-list 'eglot-server-programs
+               '((csharp-mode csharp-ts-mode)
+                 . ("csharp-ls" "server" "--stdio"))))
